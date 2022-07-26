@@ -23,6 +23,7 @@ See Tutorial: [https://github.com/petermr/docanalysis/wiki/docanalysis-Tutorial]
 # Pre-requisites
 ## General
 Python (Latest version is `3.10` but `3.8` works the best): Download & Install Python from [https://www.python.org/downloads/](https://www.python.org/downloads/)
+
 Git Bash: Download & Install Git from [https://git-scm.com/downloads](https://git-scm.com/downloads)
 
 
