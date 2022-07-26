@@ -16,7 +16,7 @@ Extract Abbreviations from the HTML
 See: [https://github.com/petermr/semanticClimate/blob/main/abbreviations/Codes/commands_abbreviation_extraction.ipynb](https://github.com/petermr/semanticClimate/blob/main/abbreviations/Codes/commands_abbreviation_extraction.ipynb)
 
 ## Step 5:
-Make a dictionary using docanalysis 
+Analyze your text using docanalysis 
 See Tutorial: [https://github.com/petermr/docanalysis/wiki/docanalysis-Tutorial](https://github.com/petermr/docanalysis/wiki/docanalysis-Tutorial)
 
 
