@@ -1,4 +1,4 @@
-# Welcome to the semanticClimate wiki! If you want to process an IPCC report to extract useful information here are the guidelines:
+# If you want to process an IPCC report to extract useful information here are the guidelines:
 
 ## STEP 1:
 Clone the semanticClimate repository in your system
