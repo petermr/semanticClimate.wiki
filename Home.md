@@ -28,4 +28,5 @@ Git Bash: Download & Install Git from [https://git-scm.com/downloads](https://gi
 
 ## For running pyamiimage
 Tesseract ([https://tesseract-ocr.github.io/tessdoc/Home.html#binaries](https://tesseract-ocr.github.io/tessdoc/Home.html#binaries))
+
 easyOCR ([https://www.jaided.ai/easyocr/](https://www.jaided.ai/easyocr/))
