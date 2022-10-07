@@ -1,13 +1,13 @@
 # What #SemanticClimate does
 # What motivates #SemanticClimate
 # How to be a part of #SemanticClimate
-## Shuttle
 ## Half Day CobLet2022 Asia Pacific Workshop
 - When: 2022-10-13
 - Where: Online 
 ## Cambridge MPhil Lecture Series (semi-closed)
-- When: 2022-10-19 ()
+- When: 2022-10-19 
 - Where: Cambridge 
+- Abstract for the presentation: http://www.talks.cam.ac.uk/show/index/134146
 ## TDWG 2022
 - When: 2022-10-20
 - Where: Online
