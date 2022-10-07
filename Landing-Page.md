@@ -13,10 +13,15 @@
 - Where: Online
 ## Event with Cambridge India Research Foundation
 - When: End of November (TBD)
-## Jan 2023 end online Hackathon Half Day (date TBD)
+## End online Hackathon Half Day (date TBD)
+- When: Jan 2023
+- Where: Online
 ## Full-Day Climate Knowledge Hunt Workshop 
 - When: March 2023 (date TBD)
 - Where: Delhi
+## Climate Knowledge Hunt Europe Tour
+- When: Sept 2023
+- Where: Cambridge, Hannover(?), Geneva
 # Past #SemanticClimate Events
 ## Piaget Hackathon
 ## TIGR2ESS Symposium
