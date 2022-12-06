@@ -29,7 +29,7 @@ https://youtu.be/7gWHprc-h1k
 * what level of youth? 
 * what sort of class projects? Let's organize this round chapter8 (urban) or 7 (agriculture) or ...
 * can we create an example for Denmark? Might have to include `pygetpapers` and search for Denmark-specific information. 
-* appeal to the hacker community among the youth - "Python for Climate". Maybe Ayush can give some ideas? I think it's just before he gets free. 
+* appeal to the hacker community among the youth - ***"Python for Climate"***. Maybe Ayush can give some ideas? I think it's just before he gets free. 
 
 
 
