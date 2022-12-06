@@ -20,5 +20,9 @@ The main challenges to adoption are:
 * a reliable distribution / especially for windows
 * enough robust dictionaries
 
+### YouTube video
+
+https://youtu.be/7gWHprc-h1k
+
 
 
