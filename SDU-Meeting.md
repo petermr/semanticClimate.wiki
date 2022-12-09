@@ -1,4 +1,4 @@
-## Agenda SDU Meeting
+## Attending
 
 Meeting date and time: 12 Dec, 13:15 - 14:00 UTC
 
@@ -17,6 +17,14 @@ From SDU:
 * Thomas Kaarsted, Deputy Head, SDUB, SDU Citizen Science Knowledge Center
 * + colleagues
 
+## Agenda (45 mins)
+
+Presentation part to last no more than 20 mins
+
+* Intro from SDU lead, semanticClimate lead (GY, PMR)
+* semanticClimate - Intern short demos TBC
+* Discussion
+
 ## About the meeting
 
 * SDU are interested in how to use the semanticClimate tools in youth citizen science projects.
@@ -26,6 +34,11 @@ From SDU:
 * The SDU team are interested to see if this is something they could run themselves and what it would take to do that.
 
 * SDU's target group for citizen science are pre-university young people.
+
+## SDU Youth Citizen Science projects
+
+* ‘Climate Future Fiction’ this morning with 100 high school students - https://twitter.com/TKaarsted/status/1589531544582078465?s=20&t=IPY6MfO_cpzkyhdWpyDnHw - news - https://us20-campaign--archive-com.translate.goog/?u=be49ec0f20ddf284a6f858d10&id=c2b7fc030f&e=32eaaca379&_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=auto 
+* Our histories - High school students pitching their research ideas - https://twitter.com/TKaarsted/status/1595006447791792128?s=20&t=IPY6MfO_cpzkyhdWpyDnHw - info - https://www.sdu.dk/en/forskning/forskningsformidling/citizenscience/vores-historie
 
 ### Note
 
