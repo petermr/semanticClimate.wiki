@@ -14,7 +14,7 @@ Please add who will attend from #semanticClimate:
 
 From SDU:
 
-* Thomas Kaarsted, Deputy Head, SDUB, SDU Citizen Science Knowledge Center
+* Thomas Kaarsted, Deputy Head, SDUB, SDU Citizen Science Knowledge Center [LIBER interview](https://libereurope.eu/article/humans-of-liber-interview-thomas-kaarsted-deputy-library-director-at-the-university-library-of-southern-denmark/)
 * + colleagues
 
 ## Agenda (45 mins)
