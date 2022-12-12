@@ -25,11 +25,16 @@ Presentation part to last no more than 20 mins
 * semanticClimate - Intern short demos TBC
 * Discussion
 
+### Material to present
+* Jupyter Notebook (Priti Chahal to present, work with Ananya Singha)
+* IPCC Chapters 3,5,8 (Sunag, Karthikeyan, Priti)
+* Dictionaries 
+
 ## About the meeting
 
-* SDU are interested in how to use the semanticClimate tools in youth citizen science projects.
+* SDU are interested in how to use the semanticClimate tools in youth citizen science projects. (via Jupyter Notebooks)
 
-* We need to demonstrate for them how semanticClimate tooling works and the competences needed to run it.
+* We need to demonstrate for them how semanticClimate tooling works and the competences needed to run it. (Show dictionaries on Github)
 
 * The SDU team are interested to see if this is something they could run themselves and what it would take to do that.
 
