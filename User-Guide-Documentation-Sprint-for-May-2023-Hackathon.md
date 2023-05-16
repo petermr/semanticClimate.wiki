@@ -33,4 +33,5 @@
 * Source semClimate graphics resources
 * Create writing and graphic style guide
 * Creat workplan with modular tasks based on 2 hour work packages for volunteers
+* Technical issue: How to move from Fidus markup: (JSON; HTML, LaTex) to Markdown and to forked multilingual translation. 
 
