@@ -34,4 +34,6 @@
 * Create writing and graphic style guide
 * Creat workplan with modular tasks based on 2 hour work packages for volunteers
 * Technical issue: How to move from Fidus markup: (JSON; HTML, LaTex) to Markdown and to forked multilingual translation. 
+* Use GitHub Project and Discussion
+* Use a GitHub Contribute configuration
 
